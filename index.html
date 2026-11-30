@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Junior Browser</title>
+  </head>
+  <body>
+    <h1>Hello Junior</h1>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sanjar.eeniger</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #101827, #243b55);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 30px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .container {
+            margin-top: 100px;
+        }
+
+        button {
+            background: #ffffff;
+            color: #152238;
+            border: none;
+            padding: 18px 35px;
+            font-size: 20px;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        #student {
+            margin-top: 30px;
+            font-size: 26px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>AKA UKALAR O‘QUV MARKAZI</header>
+
+    <div class="container">
+        <button onclick="showStudent()">
+            O‘quvchilar ismi
+        </button>
+
+        <div id="student"></div>
+    </div>
+
+    <script>
+        function showStudent() {
+            document.getElementById("student").innerHTML =
+                "Mamaraimov Sanjarbek";
+        }
+    </script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>sanjar.eeniger</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #07111f, #142d4c);
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+
+header {
+    padding: 35px 10px;
+    background: #081525;
+    border-bottom: 2px solid #00c8ff;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #00c8ff;
+    margin: 0;
+}
+
+header p {
+    color: #c5d8e8;
+}
+
+.container {
+    margin: 80px auto;
+    padding: 20px;
+    max-width: 600px;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+.card {
+    background: #1b3553;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 18px;
+    border: 1px solid #315779;
+    box-shadow: 0 8px 25px #0005;
+}
+
+button {
+    background: #00bfff;
+    color: #07111f;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.result {
+    font-size: 23px;
+    color: #00d5ff;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+footer {
+    padding: 20px;
+    color: #9db3c8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>AKA UKALAR</h1>
+    <p>O‘QUV MARKAZI</p>
+    <small>sanjar.eeniger</small>
+</header>
+
+<div class="container">
+
+    <h2>Bizning markaz</h2>
+
+    <div class="card">
+        <h3>O‘quvchilar ismi</h3>
+        <button onclick="showStudent()">Ko‘rish</button>
+        <div class="result" id="student"></div>
+    </div>
+
+    <div class="card">
+        <h3>O‘qituvchilar</h3>
+        <button onclick="showTeacher()">Ko‘rish</button>
+        <div class="result" id="teacher"></div>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 sanjar.eeniger | AKA UKALAR
+</footer>
+
+<script>
+function showStudent() {
+    document.getElementById("student").innerHTML =
+    "Mamaraimov Sanjarbek";
+}
+
+function showTeacher() {
+    document.getElementById("teacher").innerHTML =
+    "Polatov Shamshodbek";
+}
+</script>
+
+</body>
+</html>
